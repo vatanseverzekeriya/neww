@@ -8,14 +8,14 @@ import "@openzeppelin/contracts/access/Ownable.sol";
 import "@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol";
 
 /**
- * @title MyAltCoin
+ * @title DZVCoin
  * @dev Advanced ERC-20 Token with multiple features:
  * - Mintable: Owner can mint new tokens
  * - Burnable: Token holders can burn their tokens
  * - Pausable: Owner can pause/unpause all transfers
  * - Permit: Gasless approvals using EIP-2612
  */
-contract MyAltCoin is ERC20, ERC20Burnable, ERC20Pausable, Ownable, ERC20Permit {
+contract DZVCoin is ERC20, ERC20Burnable, ERC20Pausable, Ownable, ERC20Permit {
 
     // Maximum supply cap (100 million tokens)
     uint256 public constant MAX_SUPPLY = 100_000_000 * 10**18;
@@ -29,9 +29,9 @@ contract MyAltCoin is ERC20, ERC20Burnable, ERC20Pausable, Ownable, ERC20Permit 
      * @param initialSupply Initial supply of tokens (in whole tokens, will be multiplied by 10^18)
      */
     constructor(uint256 initialSupply)
-        ERC20("MyAltCoin", "MAC")
+        ERC20("DZV Coin", "DZV")
         Ownable(msg.sender)
-        ERC20Permit("MyAltCoin")
+        ERC20Permit("DZV Coin")
     {
         require(initialSupply * 10**18 <= MAX_SUPPLY, "Initial supply exceeds maximum supply");
         _mint(msg.sender, initialSupply * 10**18);

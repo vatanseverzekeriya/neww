@@ -1,6 +1,6 @@
-# 🪙 MyAltCoin (MAC)
+# 🪙 DZV Coin (DZV)
 
-**MyAltCoin** profesyonel bir ERC-20 token projesidir. Modern blockchain teknolojisi kullanılarak geliştirilmiş, tam özellikli bir kripto para birimidir.
+**DZV Coin** profesyonel bir ERC-20 token projesidir. Modern blockchain teknolojisi kullanılarak geliştirilmiş, tam özellikli bir kripto para birimidir.
 
 ## ✨ Özellikler
 
@@ -15,11 +15,11 @@
 
 | Özellik | Değer |
 |---------|-------|
-| İsim | MyAltCoin |
-| Sembol | MAC |
+| İsim | DZV Coin |
+| Sembol | DZV |
 | Decimals | 18 |
-| Başlangıç Arzı | 10,000,000 MAC |
-| Maksimum Arz | 100,000,000 MAC |
+| Başlangıç Arzı | 10,000,000 DZV |
+| Maksimum Arz | 100,000,000 DZV |
 
 ## 🚀 Kurulum
 

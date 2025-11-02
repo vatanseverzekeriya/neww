@@ -1,7 +1,7 @@
 {
-  "name": "my-altcoin",
+  "name": "dzv-coin",
   "version": "1.0.0",
-  "description": "My Custom AltCoin - ERC-20 Token",
+  "description": "DZV Coin - Professional ERC-20 Token",
   "main": "index.js",
   "scripts": {
     "compile": "hardhat compile",

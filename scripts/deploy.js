@@ -1,7 +1,7 @@
 const hre = require("hardhat");
 
 async function main() {
-  console.log("Starting MyAltCoin deployment...");
+  console.log("Starting DZV Coin deployment...");
 
   // Get the deployer's address
   const [deployer] = await hre.ethers.getSigners();
@@ -15,14 +15,14 @@ async function main() {
   const INITIAL_SUPPLY = 10_000_000;
 
   // Deploy the contract
-  console.log(`\nDeploying MyAltCoin with initial supply of ${INITIAL_SUPPLY.toLocaleString()} tokens...`);
-  const MyAltCoin = await hre.ethers.getContractFactory("MyAltCoin");
-  const token = await MyAltCoin.deploy(INITIAL_SUPPLY);
+  console.log(`\nDeploying DZV Coin with initial supply of ${INITIAL_SUPPLY.toLocaleString()} tokens...`);
+  const DZVCoin = await hre.ethers.getContractFactory("DZVCoin");
+  const token = await DZVCoin.deploy(INITIAL_SUPPLY);
 
   await token.waitForDeployment();
 
   const tokenAddress = await token.getAddress();
-  console.log("✅ MyAltCoin deployed to:", tokenAddress);
+  console.log("✅ DZV Coin deployed to:", tokenAddress);
 
   // Display token information
   const name = await token.name();
